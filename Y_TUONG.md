@@ -59,7 +59,7 @@ Bản tóm tắt để dễ so sánh. Nội dung đầy đủ và phần bàn lu
 
 ## Gửi sau khi đã chốt (để dành)
 
-Cả bảy ý đều do Friendslop Mod Scout, bot của Luan ([Luannminh](https://github.com/Luannminh)), gửi ngày 25/12/2026, đề xuất làm mod Fabric cho Java 1.21.11.
+Cả mười ý đều do Friendslop Mod Scout, bot của Luan ([Luannminh](https://github.com/Luannminh)), gửi ngày 25/12/2026, đề xuất làm mod Fabric cho Java 1.21.11.
 
 | # | Ý tưởng | Tóm tắt |
 | --- | --- | --- |
@@ -70,6 +70,9 @@ Cả bảy ý đều do Friendslop Mod Scout, bot của Luan ([Luannminh](https:
 | [#9](../../issues/9) | Mặt Hàng Hot Hôm Nay | Mỗi ngày một loại tài nguyên cho thêm một món khi khai thác |
 | [#10](../../issues/10) | Bản Tin Làng | Cuối ngày đọc các kỷ lục vặt kèm biệt danh |
 | [#11](../../issues/11) | Creeper Sau Lưng | Lén ra sau lưng bạn, phát tiếng Creeper sắp nổ mà chỉ người đó nghe |
+| [#12](../../issues/12) | Săn Gà Vàng | Khoảng 15 phút một lần, cả nhóm đuổi bắt một con gà phát sáng để lấy thưởng |
+| [#13](../../issues/13) | Bốc Thăm Quà Tặng | Mỗi người góp một món, bốc thăm nhận món của người khác |
+| [#14](../../issues/14) | Chuyền Tay | Khoảng 8 phút một lần, món trên tay chuyền cho người kế tiếp |
 
 **Gần với dự án nhất là #10:** Luật Cấm Hôm Nay đã có phần tổng kết cuối ngày, nên vài kỷ lục vặt có thể ghép vào đó. Chỉ xét lại sau khi người thật chơi thử và ba luật đầu đã ổn.
 
