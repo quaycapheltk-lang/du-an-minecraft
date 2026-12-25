@@ -15,7 +15,9 @@ if (!jar || process.env.CHAP_NHAN_EULA !== '1') {
 const CONG = Number(process.env.CONG || 20000 + process.pid % 20000)
 const thuMuc = mkdtempSync(join(tmpdir(), 'luat-cam-'))
 mkdirSync(join(thuMuc, 'world/datapacks'), { recursive: true })
-cpSync(new URL('../datapack', import.meta.url), join(thuMuc, 'world/datapacks/luat-cam'), { recursive: true })
+// Đặt DATAPACK=/duong/dan/goi.zip để kiểm tệp đóng gói thay cho thư mục mã.
+if (process.env.DATAPACK) cpSync(resolve(process.env.DATAPACK), join(thuMuc, 'world/datapacks/luat-cam.zip'))
+else cpSync(new URL('../datapack', import.meta.url), join(thuMuc, 'world/datapacks/luat-cam'), { recursive: true })
 writeFileSync(join(thuMuc, 'eula.txt'), 'eula=true\n')
 writeFileSync(join(thuMuc, 'server.properties'), `server-ip=127.0.0.1
 server-port=${CONG}

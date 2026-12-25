@@ -67,4 +67,13 @@ await buoiThu(async ({ an, binh, kiem, co, diem, datLuat, nhay, lenh, doi, cho }
   const daBoc = new Set()
   for (let i = 0; i < 12; i++) { lenh('function luatcam:chon_luat {so:6}'); daBoc.add(await diem('#luat', 'luatcam.bien')) }
   kiem('chọn luật: lần nào cũng đúng', daBoc.size === 1 && daBoc.has(6))
+
+  // Cả nhóm đi ngủ thì sang ngày mới và tổng kết.
+  lenh('difficulty peaceful'); lenh('fill -8 -60 -8 8 -58 12 air'); await cho(300)
+  for (const x of [0, 4]) { lenh(`setblock ${x} -60 0 red_bed[part=foot,facing=south]`); lenh(`setblock ${x} -60 1 red_bed[part=head,facing=south]`) }
+  lenh('tp An 1.5 -60 0.5'); lenh('tp Binh 5.5 -60 0.5'); lenh('time set 14000'); await cho(1200)
+  const ngay = await diem('#ngay', 'luatcam.bien'); binh.chatLog.length = 0
+  await Promise.all([an.sleep(an.blockAt(new Vec3(0, -60, 0))), binh.sleep(binh.blockAt(new Vec3(4, -60, 0)))])
+  await doi(() => co(binh, 'Tổng kết Luật Cấm'), 'tổng kết sau khi ngủ', 9000); await cho(300)
+  kiem('cả nhóm đi ngủ: sang ngày, có tổng kết và luật mới', await diem('#ngay', 'luatcam.bien') === ngay + 1 && co(binh, 'Hôm nay cấm'))
 })

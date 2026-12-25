@@ -1,6 +1,6 @@
 # Luật Cấm Hôm Nay
 
-Mỗi ngày trong Minecraft, cả nhóm chịu chung một điều cấm. Ai phạm bị gọi tên trước mọi người, sang ngày mới thì tổng kết xem ai là **Công Dân Gương Mẫu**, ai là **Kẻ Phá Luật**.
+Mỗi ngày trong Minecraft, cả nhóm chịu chung một điều cấm. Ai phạm bị gọi tên trước mọi người, sang ngày mới thì tổng kết xem ai là **Công Dân Gương Mẫu**, ai là **Kẻ Phá Luật**. Kèm theo là **Bản Tin Làng**, đọc kỷ lục vặt trong ngày.
 
 Đây là datapack (gói luật chơi) cho **Minecraft Java 1.21.11**. Chỉ cần cài vào thế giới hoặc máy chủ, bạn bè vào chơi không phải cài gì.
 
@@ -24,10 +24,22 @@ Mỗi ngày trong Minecraft, cả nhóm chịu chung một điều cấm. Ai ph�
 - Phải có mặt ít nhất nửa ngày mới được làm Công Dân Gương Mẫu.
 - Chế độ sáng tạo và khán giả không tham gia.
 
+### Bản Tin Làng
+
+Đọc ngay sau phần tổng kết, khi có từ hai người chơi. Hạng mục không ai có điểm thì bỏ qua, hòa thì nêu tên tất cả.
+
+| Danh hiệu | Dành cho người |
+| --- | --- |
+| Đôi Chân Không Mỏi | Đi bộ xa nhất |
+| Tay Săn Cừ Khôi | Hạ nhiều sinh vật nhất, tính cả bò, gà |
+| Thủ Kho Tò Mò | Mở rương nhiều lần nhất |
+| Bao Cát Của Làng | Nhận nhiều sát thương nhất |
+| Khách Quen Điểm Hồi Sinh | Chết nhiều lần nhất |
+
 ## Cài đặt
 
-1. Bấm **Code → Download ZIP** ở trang này rồi giải nén.
-2. Chép thư mục `datapack` vào thư mục `datapacks` của thế giới, đổi tên thành `luat-cam`. Đúng thì có tệp `datapacks/luat-cam/pack.mcmeta`.
+1. Tải `luat-cam-0.2.zip` ở [trang phát hành](../../releases).
+2. Chép tệp đó vào thư mục `datapacks` của thế giới, không cần giải nén. Nếu đang dùng bản cũ thì xóa bản cũ khỏi `datapacks` trước.
 3. Mở thế giới, hoặc gõ `/reload` nếu đang mở. Trò chơi tự bật.
 
 ## Lệnh cho chủ phòng
@@ -47,7 +59,7 @@ Cần bật cheat hoặc có quyền quản trị (OP).
 - [x] Chốt một ý tưởng, xem [kế hoạch](KE_HOACH.md)
 - [x] Bản nền 0.1 với ba luật
 - [x] Đủ tám luật, sửa lỗi nảy trên khối slime bị tính là nhảy
-- [ ] Bản Tin Làng: đọc kỷ lục vặt cuối ngày (đang làm)
+- [x] Bản 0.2: thêm Bản Tin Làng, đọc kỷ lục vặt cuối ngày
 - [x] Kiểm tự động trên máy chủ 1.21.11 với người chơi giả
 - [ ] Chơi thử với 3 đến 4 người thật
 - [ ] Chỉnh theo góp ý, ra bản 1.0
@@ -83,7 +95,7 @@ SERVER_JAR=/duong/dan/server.jar CHAP_NHAN_EULA=1 npm test
 
 [MIT](LICENSE). Gửi pull request nghĩa là bạn đồng ý phát hành phần đóng góp theo giấy phép này.
 
-Ý tưởng gốc: Friendslop Mod Scout, bot của Luan ([Luannminh](https://github.com/Luannminh)), ở [#3](../../issues/3).
+Ý tưởng gốc: Friendslop Mod Scout, bot của Luan ([Luannminh](https://github.com/Luannminh)), ở [#3](../../issues/3). Bản Tin Làng dựa trên [#10](../../issues/10) của cùng tác giả.
 
 ---
 

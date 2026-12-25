@@ -74,7 +74,7 @@ Cả mười ý đều do Friendslop Mod Scout, bot của Luan ([Luannminh](http
 | [#13](../../issues/13) | Bốc Thăm Quà Tặng | Mỗi người góp một món, bốc thăm nhận món của người khác |
 | [#14](../../issues/14) | Chuyền Tay | Khoảng 8 phút một lần, món trên tay chuyền cho người kế tiếp |
 
-**Gần với dự án nhất là #10:** Luật Cấm Hôm Nay đã có phần tổng kết cuối ngày, nên đang được ghép vào đó cho bản 0.2.
+**Gần với dự án nhất là #10:** Luật Cấm Hôm Nay đã có phần tổng kết cuối ngày, nên đã được ghép vào đó từ bản 0.2.
 
 ## Vì sao chọn #3
 

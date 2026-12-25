@@ -22,3 +22,4 @@ scoreboard objectives add luatcam.cau_gio minecraft.used:minecraft.wind_charge
 scoreboard players set #so_luat luatcam.bien 8
 # Lần cài đầu tiên: bật sẵn.
 execute unless score #bat luatcam.bien matches 0.. run scoreboard players set #bat luatcam.bien 1
+function luatcam:ban_tin/nap

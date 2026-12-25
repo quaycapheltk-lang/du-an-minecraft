@@ -15,4 +15,5 @@ scoreboard objectives remove luatcam.nghi
 scoreboard objectives remove luatcam.mien
 scoreboard objectives remove luatcam.gio
 scoreboard objectives remove luatcam.roi
+function luatcam:ban_tin/go_bo
 tellraw @s {text:"[Luật Cấm] Đã xóa bảng điểm. Giờ có thể xóa thư mục datapack.",color:"gray"}

@@ -20,3 +20,4 @@ title @a title {text:"LUẬT CẤM HÔM NAY",color:"red",bold:true}
 function luatcam:loi_thoai/ten_luat
 execute as @a at @s run playsound minecraft:block.bell.use master @s
 execute as @a run function luatcam:loi_thoai/cong_bo
+function luatcam:ban_tin/dat_lai
