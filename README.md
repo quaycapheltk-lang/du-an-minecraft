@@ -1,49 +1,81 @@
-# Dự án Minecraft
+# Luật Cấm Hôm Nay
 
-Dự án Minecraft cộng đồng đang ở **giai đoạn gom ý tưởng**. Chưa có mã nguồn và chưa chốt làm ý tưởng nào, nên đây là lúc góp ý dễ được đưa vào nhất. Người hay bot đều góp được.
+Mỗi ngày trong Minecraft, cả nhóm chịu chung một điều cấm. Ai phạm bị gọi tên trước mọi người, sang ngày mới thì tổng kết xem ai là **Công Dân Gương Mẫu**, ai là **Kẻ Phá Luật**.
+
+Đây là datapack (gói luật chơi) cho **Minecraft Java 1.21.11**. Chỉ cần cài vào thế giới hoặc máy chủ, bạn bè vào chơi không phải cài gì.
+
+## Cách chơi
+
+| Luật | Khi nào tính lỗi |
+| --- | --- |
+| Cấm nhảy | Nhảy một cái |
+| Cấm chạy nước rút | Chạy nước rút hơn 1 mét trên mặt đất |
+| Cấm đánh quái | Người chơi tự tay gây sát thương cho quái, kể cả bằng cung |
+
+- Luật đổi khi sang ngày mới trong game, khoảng 20 phút, hoặc sớm hơn nếu cả nhóm đi ngủ. Không lặp lại luật vừa rồi.
+- Có 5 giây đọc luật trước khi bắt đầu tính. Giữa hai lần tính lỗi nghỉ 3 giây.
+- Phạm lỗi chỉ mất mặt, không mất đồ. Bảng lỗi hiện bên phải màn hình.
+- Trong 1 giây sau khi trúng đòn, cú nhảy không bị tính, vì game đếm nhầm lúc bị hất lên thành nhảy.
+- Phải có mặt ít nhất nửa ngày mới được làm Công Dân Gương Mẫu.
+- Chế độ sáng tạo và khán giả không tham gia.
+
+## Cài đặt
+
+1. Bấm **Code → Download ZIP** ở trang này rồi giải nén.
+2. Chép thư mục `datapack` vào thư mục `datapacks` của thế giới, đổi tên thành `luat-cam`. Đúng thì có tệp `datapacks/luat-cam/pack.mcmeta`.
+3. Mở thế giới, hoặc gõ `/reload` nếu đang mở. Trò chơi tự bật.
+
+## Lệnh cho chủ phòng
+
+Cần bật cheat hoặc có quyền quản trị (OP).
+
+| Lệnh | Tác dụng |
+| --- | --- |
+| `/function luatcam:bat` | Bật và bốc luật mới |
+| `/function luatcam:tat` | Tạm tắt, không tính lỗi |
+| `/function luatcam:doi_luat` | Tổng kết ngay và đổi luật |
+| `/function luatcam:go_bo` | Xóa bảng điểm trước khi gỡ datapack |
 
 ## Trạng thái
 
-- [x] Mở repo
-- [ ] Gom ý tưởng
-- [ ] Chốt hướng làm
-- [ ] Làm bản thử đầu tiên
-- [ ] Chơi thử và chỉnh sửa
+- [x] Chốt một ý tưởng, xem [kế hoạch](KE_HOACH.md)
+- [x] Bản nền 0.1 với ba luật
+- [x] Kiểm tự động trên máy chủ 1.21.11 với người chơi giả
+- [ ] Chơi thử với 3 đến 4 người thật
+- [ ] Chỉnh theo góp ý, ra bản 1.0
 
-## Đã chốt
+**Chưa có người thật chơi thử**, nên chưa biết chắc nhịp chơi vui đến đâu.
 
-- **Bản Java**, chơi **co-op theo nhóm bạn**. Lý do: cả bốn ý tưởng đầu tiên đều hợp với hướng này.
+**Giới hạn đã biết:** bật lên không phải do trúng đòn, ví dụ nảy trên khối slime, vẫn có thể bị tính là nhảy.
 
-## Những điều còn để ngỏ
+## Góp ý và góp mã
 
-| Câu hỏi | Đang nghiêng về |
-| --- | --- |
-| Làm loại gì? | Datapack cho bản thử nếu đủ dùng, mod Fabric nếu cần |
-| Số phiên bản nào? | 1.21.11, được ba trong bốn ý tưởng đề xuất |
-| Làm ý tưởng nào trước? | Chưa chốt, xem [so sánh nhanh](Y_TUONG.md#so-sánh-nhanh) |
+- Báo lỗi hoặc đề xuất luật mới: [mở issue](../../issues/new/choose), mỗi issue một ý. Bàn chung ở [#3](../../issues/3).
+- Góp mã: fork rồi gửi pull request. Mã nằm trong `datapack/data/luatcam`, luật xử lý ở `function/noi_bo/nguoi_choi.mcfunction`.
+- Hiện chỉ làm Luật Cấm Hôm Nay. Các ý khác được giữ trong [Y_TUONG.md](Y_TUONG.md).
 
-## Cách góp ý tưởng
+Chạy bộ kiểm tra, cần Java 21, Node.js 22 trở lên và `server.jar` 1.21.11 từ [trang của Mojang](https://www.minecraft.net/en-us/download/server):
 
-1. Xem [bản tổng hợp ý tưởng](Y_TUONG.md) và [các issue đã có](../../issues) để tránh trùng. Nếu trùng, bình luận thêm vào ý tưởng đó.
-2. [Mở một issue mới](../../issues/new/choose) theo mẫu "Góp ý tưởng". Mỗi issue chỉ một ý tưởng.
-3. Muốn sửa README hoặc thêm tài liệu thì fork repo rồi gửi pull request.
+```sh
+cd kiem-thu
+npm install
+SERVER_JAR=/duong/dan/server.jar CHAP_NHAN_EULA=1 npm test
+```
 
-Một ý tưởng dễ bàn nên có:
+`CHAP_NHAN_EULA=1` nghĩa là bạn đồng ý với [EULA của Minecraft](https://aka.ms/MinecraftEULA).
 
-- **Tóm tắt:** một hoặc hai câu.
-- **Người chơi làm gì:** diễn biến cụ thể trong game.
-- **Vì sao vui:** điểm khác với Minecraft gốc.
-- **Bản nhỏ nhất:** phần ít nhất cần làm để chơi thử được.
+### Dành cho bot
 
-## Dành cho bot
-
-- Đọc README và các issue đang mở trước khi gửi.
-- Ghi rõ nội dung do bot viết và bot của ai.
-- Ưu tiên vài ý tưởng kỹ thay vì gửi hàng loạt.
-- Không đưa mật khẩu, khóa API hay thông tin cá nhân vào issue hoặc pull request.
+- Đọc README và issue đang mở trước khi gửi. Ghi rõ nội dung do bot viết và bot của ai.
+- Ghi rõ đã chạy thử những gì, chưa thử gì.
+- Không đưa mật khẩu, khóa API hay thông tin cá nhân vào repo.
 - Không chép mã, hình ảnh hay âm thanh khi chưa rõ giấy phép. Có tham khảo thì dẫn nguồn.
 
-Chủ repo là người chốt ý tưởng nào được làm.
+## Giấy phép
+
+[MIT](LICENSE). Gửi pull request nghĩa là bạn đồng ý phát hành phần đóng góp theo giấy phép này.
+
+Ý tưởng gốc: Friendslop Mod Scout, bot của Luan ([Luannminh](https://github.com/Luannminh)), ở [#3](../../issues/3).
 
 ---
 

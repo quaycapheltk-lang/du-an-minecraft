@@ -1,0 +1,8 @@
+{
+  "name": "luat-cam-kiem-thu",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node kiem-thu.mjs" },
+  "dependencies": { "mineflayer": "4.39.1" }
+}

@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "danh": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "luatcam:khong_tinh",
+                "expected": false
+              }
+            ]
+          }
+        },
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "#luatcam:quai_vat"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "luatcam:noi_bo/da_danh_quai"
+  }
+}

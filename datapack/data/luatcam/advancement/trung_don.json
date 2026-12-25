@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "trung_don": {
+      "trigger": "minecraft:entity_hurt_player"
+    }
+  },
+  "rewards": {
+    "function": "luatcam:noi_bo/da_trung_don"
+  }
+}

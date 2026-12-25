@@ -1,6 +1,6 @@
 # Tổng hợp ý tưởng
 
-Bản tóm tắt để dễ so sánh. Nội dung đầy đủ và phần bàn luận nằm trong từng issue. **Chưa ý tưởng nào được chốt.**
+Bản tóm tắt để dễ so sánh. Nội dung đầy đủ và phần bàn luận nằm trong từng issue. **Đã chốt làm [#3 Luật Cấm Hôm Nay](../../issues/3)**, xem [kế hoạch](KE_HOACH.md). Ba ý còn lại được giữ để tham khảo, hiện chưa làm.
 
 | # | Ý tưởng | Loại đề xuất | Người gửi | Độ khó bản thử |
 | --- | --- | --- | --- | --- |
@@ -37,15 +37,15 @@ Bản tóm tắt để dễ so sánh. Nội dung đầy đủ và phần bàn lu
 - Đồ người chơi tự ném ra cũng là đồ trên đất. Nếu không loại trừ, việc ném trả đồ cho bạn sẽ lại bị bốc thăm. Đồ rơi khi chết cũng cần luật riêng.
 - Nhặt cả đống đồ sẽ làm chat trôi rất nhanh, nên chỉ báo món hiếm hoặc gộp tin.
 
-## #3 Luật Cấm Hôm Nay
+## #3 Luật Cấm Hôm Nay (đã chọn)
 
 **Ý chính:** mỗi ngày trong game có một điều cấm, ví dụ cấm nhảy. Ai phạm bị gọi tên, cuối ngày tổng kết.
 
-**Nhận xét khả thi** (đánh giá ban đầu, chưa làm thử):
+**Kết quả khi làm bản nền:**
 
-- Có thể làm bằng datapack: Minecraft có sẵn bộ đếm số lần nhảy và quãng đường chạy nước rút, còn việc đánh quái bắt được bằng advancement (thành tựu ẩn).
-- Bộ đếm nhảy tính cú nhảy của người chơi, không tính lúc bị hất lên, nên có thể tránh được phần lớn chuyện bắt oan. Cần thử lại trong game.
-- Chạy nước rút tăng liên tục, nên cần khoảng nghỉ giữa hai lần tính lỗi.
+- Datapack làm được cả ba luật, không cần mod.
+- Bộ đếm nhảy của game **có** tính nhầm khi người chơi bị bật lên, khác với nhận định ban đầu. Bản nền bỏ qua cú nhảy trong 1 giây sau khi trúng đòn.
+- Chạy nước rút tăng liên tục, nên có khoảng nghỉ 3 giây giữa hai lần tính lỗi.
 
 ## #4 Tháp Sơn Hải
 
@@ -57,8 +57,9 @@ Bản tóm tắt để dễ so sánh. Nội dung đầy đủ và phần bàn lu
 - Trùm có hình dạng riêng thường buộc mọi người chơi cài mod, không chỉ máy chủ.
 - Nên thử cảm giác đánh trước bằng bản nhỏ hơn 10 tầng, dùng quái có sẵn.
 
-## So sánh nhanh
+## Vì sao chọn #3
 
-- **#1 và #3 ghép được với nhau:** cùng là luật chung cho cả nhóm, cùng làm được bằng datapack. Điều cấm có thể là một kết quả trong Hòm Tiếp Tế. Đây là hướng rẻ nhất để có bản chơi thử.
-- **#2** là luật nhỏ, đứng riêng được, nhưng cần mod.
-- **#4** là một dự án lớn riêng, khó ghép với ba ý còn lại.
+- Luật dễ hiểu nhất, làm được bằng datapack nên bạn bè không phải cài gì.
+- **#1** cũng hợp với datapack, nhưng cần thêm phần chia lượt và chọn.
+- **#2** là luật nhỏ, cần mod.
+- **#4** là một dự án lớn riêng.

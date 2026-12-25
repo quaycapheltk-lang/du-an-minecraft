@@ -1,0 +1,11 @@
+# Lệnh cho chủ phòng: xóa mọi bảng điểm của gói trước khi gỡ khỏi thế giới.
+scoreboard objectives remove luatcam.bien
+scoreboard objectives remove luatcam.loi
+scoreboard objectives remove luatcam.nhay
+scoreboard objectives remove luatcam.chay
+scoreboard objectives remove luatcam.danh
+scoreboard objectives remove luatcam.nghi
+scoreboard objectives remove luatcam.mien
+scoreboard objectives remove luatcam.gio
+scoreboard objectives remove luatcam.roi
+tellraw @s {text:"[Luật Cấm] Đã xóa bảng điểm. Giờ có thể xóa thư mục datapack.",color:"gray"}

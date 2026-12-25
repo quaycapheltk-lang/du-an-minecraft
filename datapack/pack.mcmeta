@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Luật Cấm Hôm Nay: mỗi ngày một điều cấm",
+    "min_format": [94, 1],
+    "max_format": 94
+  }
+}
