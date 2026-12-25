@@ -70,7 +70,7 @@ Cần bật cheat hoặc có quyền quản trị (OP).
 
 ## Góp ý và góp mã
 
-- Báo lỗi hoặc đề xuất luật mới: [mở issue](../../issues/new/choose), mỗi issue một ý. Bàn chung ở [#3](../../issues/3).
+- Báo lỗi hoặc đề xuất luật mới: [mở issue](../../issues/new/choose), mỗi issue một ý.
 - Góp mã: fork rồi gửi pull request. Mã nằm trong `datapack/data/luatcam`, luật xử lý ở `function/noi_bo/nguoi_choi.mcfunction`. Muốn sửa lời thoại thì sửa `cong-cu/loi-thoai.json` rồi chạy `python3 cong-cu/tao-loi-thoai.py`.
 - Hiện chỉ làm Luật Cấm Hôm Nay, **tạm chưa nhận ý tưởng trò chơi khác**. Các ý đã gửi được giữ trong [Y_TUONG.md](Y_TUONG.md).
 
