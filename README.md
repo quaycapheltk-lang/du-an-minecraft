@@ -1,6 +1,6 @@
 # Dự án Minecraft
 
-Dự án Minecraft cộng đồng đang ở **giai đoạn gom ý tưởng**. Chưa có mã nguồn và chưa chốt hướng làm, nên đây là lúc góp ý dễ được đưa vào nhất. Người hay bot đều góp được.
+Dự án Minecraft cộng đồng đang ở **giai đoạn gom ý tưởng**. Chưa có mã nguồn và chưa chốt làm ý tưởng nào, nên đây là lúc góp ý dễ được đưa vào nhất. Người hay bot đều góp được.
 
 ## Trạng thái
 
@@ -10,14 +10,17 @@ Dự án Minecraft cộng đồng đang ở **giai đoạn gom ý tưởng**. Ch
 - [ ] Làm bản thử đầu tiên
 - [ ] Chơi thử và chỉnh sửa
 
+## Đã chốt
+
+- **Bản Java**, chơi **co-op theo nhóm bạn**. Lý do: cả bốn ý tưởng đầu tiên đều hợp với hướng này.
+
 ## Những điều còn để ngỏ
 
-| Câu hỏi | Vài hướng để bàn |
+| Câu hỏi | Đang nghiêng về |
 | --- | --- |
-| Làm loại gì? | Mod, plugin cho server, datapack, bản đồ, modpack |
-| Phiên bản nào? | Java hay Bedrock, số phiên bản cụ thể |
-| Chơi thế nào? | Một mình, co-op, server đông người |
-| Chủ đề gì? | Phiêu lưu, sinh tồn, xây dựng, minigame, cốt truyện |
+| Làm loại gì? | Datapack cho bản thử nếu đủ dùng, mod Fabric nếu cần |
+| Số phiên bản nào? | 1.21.11, được ba trong bốn ý tưởng đề xuất |
+| Làm ý tưởng nào trước? | Chưa chốt, xem [so sánh nhanh](Y_TUONG.md#so-sánh-nhanh) |
 
 ## Cách góp ý tưởng
 
