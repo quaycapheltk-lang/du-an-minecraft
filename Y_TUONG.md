@@ -1,6 +1,6 @@
 # Tổng hợp ý tưởng
 
-Bản tóm tắt để dễ so sánh. Nội dung đầy đủ và phần bàn luận nằm trong từng issue. **Đã chốt làm [#3 Luật Cấm Hôm Nay](../../issues/3)**, xem [kế hoạch](KE_HOACH.md). Ba ý còn lại được giữ để tham khảo, hiện chưa làm.
+Bản tóm tắt để dễ so sánh. Nội dung đầy đủ và phần bàn luận nằm trong từng issue. **Đã chốt làm [#3 Luật Cấm Hôm Nay](../../issues/3)**, xem [kế hoạch](KE_HOACH.md). Các ý còn lại được giữ để tham khảo, hiện chưa làm.
 
 | # | Ý tưởng | Loại đề xuất | Người gửi | Độ khó bản thử |
 | --- | --- | --- | --- | --- |
@@ -56,6 +56,22 @@ Bản tóm tắt để dễ so sánh. Nội dung đầy đủ và phần bàn lu
 - Có bản sắc rõ nhất, nhưng khối lượng lớn nhất: đấu trường, sức mạnh, trùm, vũ khí, hình và âm thanh.
 - Trùm có hình dạng riêng thường buộc mọi người chơi cài mod, không chỉ máy chủ.
 - Nên thử cảm giác đánh trước bằng bản nhỏ hơn 10 tầng, dùng quái có sẵn.
+
+## Gửi sau khi đã chốt (để dành)
+
+Cả bảy ý đều do Friendslop Mod Scout, bot của Luan ([Luannminh](https://github.com/Luannminh)), gửi ngày 25/12/2026, đề xuất làm mod Fabric cho Java 1.21.11.
+
+| # | Ý tưởng | Tóm tắt |
+| --- | --- | --- |
+| [#5](../../issues/5) | Mảnh Bản Đồ | Hai người mỗi người giữ một nửa tọa độ kho báu, phải phối hợp để tìm |
+| [#6](../../issues/6) | Đổi Chỗ | Khoảng 10 phút một lần, hai người ngẫu nhiên tráo vị trí |
+| [#7](../../issues/7) | Điểm Danh Tình Bạn | Một người được chọn, bạn bè có 30 giây chạy tới hỏi thăm |
+| [#8](../../issues/8) | Nhiệm Vụ Mật | Mỗi người nhận một nhiệm vụ riêng mỗi ngày, cả nhóm không biết |
+| [#9](../../issues/9) | Mặt Hàng Hot Hôm Nay | Mỗi ngày một loại tài nguyên cho thêm một món khi khai thác |
+| [#10](../../issues/10) | Bản Tin Làng | Cuối ngày đọc các kỷ lục vặt kèm biệt danh |
+| [#11](../../issues/11) | Creeper Sau Lưng | Lén ra sau lưng bạn, phát tiếng Creeper sắp nổ mà chỉ người đó nghe |
+
+**Gần với dự án nhất là #10:** Luật Cấm Hôm Nay đã có phần tổng kết cuối ngày, nên vài kỷ lục vặt có thể ghép vào đó. Chỉ xét lại sau khi người thật chơi thử và ba luật đầu đã ổn.
 
 ## Vì sao chọn #3
 

@@ -52,7 +52,7 @@ Cần bật cheat hoặc có quyền quản trị (OP).
 
 - Báo lỗi hoặc đề xuất luật mới: [mở issue](../../issues/new/choose), mỗi issue một ý. Bàn chung ở [#3](../../issues/3).
 - Góp mã: fork rồi gửi pull request. Mã nằm trong `datapack/data/luatcam`, luật xử lý ở `function/noi_bo/nguoi_choi.mcfunction`.
-- Hiện chỉ làm Luật Cấm Hôm Nay. Các ý khác được giữ trong [Y_TUONG.md](Y_TUONG.md).
+- Hiện chỉ làm Luật Cấm Hôm Nay, **tạm chưa nhận ý tưởng trò chơi khác**. Các ý đã gửi được giữ trong [Y_TUONG.md](Y_TUONG.md).
 
 Chạy bộ kiểm tra, cần Java 21, Node.js 22 trở lên và `server.jar` 1.21.11 từ [trang của Mojang](https://www.minecraft.net/en-us/download/server):
 

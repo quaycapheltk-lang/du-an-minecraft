@@ -19,5 +19,5 @@ Chốt ngày 25/12/2026: chỉ làm **một** ý tưởng, [Luật Cấm Hôm Na
 
 ## Chưa làm lúc này
 
-- Ba ý tưởng còn lại trong [Y_TUONG.md](Y_TUONG.md).
+- Các ý tưởng còn lại trong [Y_TUONG.md](Y_TUONG.md).
 - Hình phạt mất đồ, giao diện riêng, mod phải cài ở máy người chơi.
