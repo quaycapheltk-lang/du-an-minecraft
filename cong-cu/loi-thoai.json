@@ -1,10 +1,74 @@
 {
-  "1": {"ten": "Cấm nhảy", "cong_bo": "Hôm nay cấm nhảy. Gặp bậc cao thì kê thang, đừng nhún.", "pham": ["vừa nhảy, cả làng đều thấy!", "vừa nhảy, chân không chịu nghe lời.", "lại nhảy, tưởng không ai nhìn."]},
-  "2": {"ten": "Cấm chạy nước rút", "cong_bo": "Hôm nay cấm chạy nước rút. Đi bộ cho khỏe.", "pham": ["vừa chạy nước rút, vội đi đâu thế?", "vừa chạy, quên mất mình đang đi dạo.", "vừa chạy nước rút, trưởng thôn đuổi không kịp."]},
-  "3": {"ten": "Cấm đánh quái", "cong_bo": "Hôm nay cấm đánh quái. Có gì từ từ nói chuyện.", "pham": ["vừa đánh quái, chưa kịp nghe nó giải thích.", "vừa đánh quái, bên kia đòi gặp luật sư.", "vừa đánh quái, bạo lực không giải quyết được gì."]},
-  "4": {"ten": "Cấm ăn uống", "cong_bo": "Hôm nay cấm ăn uống. Đói là cảm giác thôi.", "pham": ["vừa ăn vụng, còn dính mép kìa.", "vừa bỏ bụng một món, cả làng nghe tiếng nhai.", "vừa ăn uống, ý chí đã thua cái bụng."]},
-  "5": {"ten": "Cấm cúi người", "cong_bo": "Hôm nay cấm cúi người. Ngẩng cao đầu mà sống.", "pham": ["vừa cúi người, đánh rơi gì à?", "vừa khom lưng, lén lút thấy rõ.", "vừa cúi người, trưởng thôn thấy hết rồi."]},
-  "6": {"ten": "Cấm mở rương và thùng", "cong_bo": "Hôm nay cấm mở rương và thùng. Đồ ai nấy ôm.", "pham": ["vừa mở kho, tay nhanh hơn não.", "vừa lục rương thùng, nói là chỉ nhìn thôi.", "vừa mở đồ ra xem, cả làng nghe tiếng kẹt."]},
-  "7": {"ten": "Cấm xuống nước", "cong_bo": "Hôm nay cấm xuống nước. Đi thuyền thì được.", "pham": ["đang ướt, khỏi chối.", "vừa xuống nước, bảo là trượt chân.", "vừa xuống nước, cá đã làm chứng."]},
-  "8": {"ten": "Cấm chết", "cong_bo": "Hôm nay cấm chết. Ai chết phải chịu trách nhiệm.", "pham": ["vừa chết khi chưa xin phép.", "vừa chết, vi phạm nghiêm trọng nội quy.", "vừa chết, biên bản đã lập xong."]}
+  "1": {
+    "ten": "Cấm nhảy",
+    "cong_bo": "Hôm nay cấm nhảy. Mọi ý định bay đều bị bác bỏ.",
+    "pham": [
+      "vừa nhảy, không khí không cấp phép đâu.",
+      "vừa nhảy lên, trái quy chế tiếp đất của thôn.",
+      "vừa nhảy lén, làng đã lập biên bản rồi."
+    ]
+  },
+  "2": {
+    "ten": "Cấm chạy nước rút",
+    "cong_bo": "Hôm nay cấm chạy nước rút. Có việc gấp cũng vui lòng đi bộ.",
+    "pham": [
+      "vừa chạy nước rút, tưởng mình đang trễ họp.",
+      "vừa chạy nước rút, đề nghị đi bộ lại ngay.",
+      "vừa chạy nước rút, bụi bay mù cả đường làng."
+    ]
+  },
+  "3": {
+    "ten": "Cấm đánh quái",
+    "cong_bo": "Hôm nay cấm đánh quái. Thôn đang thử nghiệm sống hòa bình.",
+    "pham": [
+      "vừa đánh quái, phá vỡ thỏa thuận hòa bình.",
+      "vừa đánh quái, thôn chưa duyệt lệnh động thủ.",
+      "vừa đánh quái, tự chịu trách nhiệm với nó."
+    ]
+  },
+  "4": {
+    "ten": "Cấm ăn uống",
+    "cong_bo": "Hôm nay cấm ăn uống. Đói thì nhìn cảnh cho qua cơn.",
+    "pham": [
+      "vừa lén ăn uống, cả làng đang nhịn đấy.",
+      "vừa ăn uống công khai, coi luật như không.",
+      "vừa lén ăn uống, chưa xin phép tổ trưởng."
+    ]
+  },
+  "5": {
+    "ten": "Cấm cúi người",
+    "cong_bo": "Hôm nay cấm cúi người. Đứng thẳng lên, phím Shift tạm niêm phong.",
+    "pham": [
+      "vừa cúi người, đừng tưởng rón rén là thoát.",
+      "vừa nhấn Shift cúi xuống, thôn thấy hết rồi.",
+      "vừa cúi người lén lút, tư thế không hợp lệ."
+    ]
+  },
+  "6": {
+    "ten": "Cấm mở rương và thùng",
+    "cong_bo": "Hôm nay cấm mở rương và thùng. Cất đồ thì cứ ôm trên tay.",
+    "pham": [
+      "vừa mở rương hoặc thùng, chưa ai cấp phép.",
+      "vừa lục rương hay thùng, cả làng đều thấy.",
+      "vừa táy máy mở rương hoặc thùng của thôn."
+    ]
+  },
+  "7": {
+    "ten": "Cấm xuống nước",
+    "cong_bo": "Hôm nay cấm xuống nước. Làng chưa bố trí đội cứu hộ đâu.",
+    "pham": [
+      "vừa xuống nước, cả thôn không ra vớt đâu.",
+      "vừa nhúng chân xuống nước, phạm lệnh rồi.",
+      "vừa lội xuống nước, biên bản ghi ướt sũng."
+    ]
+  },
+  "8": {
+    "ten": "Cấm chết",
+    "cong_bo": "Hôm nay cấm chết. Mọi trường hợp nằm xuống đều không được duyệt.",
+    "pham": [
+      "vừa chết, thôn chưa duyệt đơn xin nghỉ.",
+      "vừa chết, đúng thứ duy nhất hôm nay cấm.",
+      "vừa chết, giấy phạt gửi về điểm hồi sinh."
+    ]
+  }
 }
