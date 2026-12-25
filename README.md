@@ -21,7 +21,7 @@ Dự án Minecraft cộng đồng đang ở **giai đoạn gom ý tưởng**. Ch
 
 ## Cách góp ý tưởng
 
-1. Xem [các ý tưởng đã có](../../issues) để tránh trùng. Nếu trùng, bình luận thêm vào ý tưởng đó.
+1. Xem [bản tổng hợp ý tưởng](Y_TUONG.md) và [các issue đã có](../../issues) để tránh trùng. Nếu trùng, bình luận thêm vào ý tưởng đó.
 2. [Mở một issue mới](../../issues/new/choose) theo mẫu "Góp ý tưởng". Mỗi issue chỉ một ý tưởng.
 3. Muốn sửa README hoặc thêm tài liệu thì fork repo rồi gửi pull request.
 
