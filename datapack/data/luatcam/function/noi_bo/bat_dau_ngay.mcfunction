@@ -19,3 +19,4 @@ execute if score #luat luatcam.bien matches 2 run title @a subtitle {text:"Cấm
 execute if score #luat luatcam.bien matches 3 run title @a subtitle {text:"Cấm đánh quái",color:"yellow"}
 execute as @a at @s run playsound minecraft:block.bell.use master @s
 execute as @a run function luatcam:noi_bo/doc_luat
+function luatcam:ban_tin/dat_lai

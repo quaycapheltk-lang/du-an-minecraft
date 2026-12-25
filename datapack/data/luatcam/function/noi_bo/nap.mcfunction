@@ -13,3 +13,4 @@ scoreboard objectives add luatcam.roi minecraft.custom:minecraft.leave_game
 scoreboard players set #3 luatcam.bien 3
 # Lần cài đầu tiên: bật sẵn.
 execute unless score #bat luatcam.bien matches 0.. run scoreboard players set #bat luatcam.bien 1
+function luatcam:ban_tin/nap
