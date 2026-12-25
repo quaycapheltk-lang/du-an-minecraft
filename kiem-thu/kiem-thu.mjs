@@ -64,12 +64,12 @@ await buoiThu(async ({ an, binh, kiem, co, vao, diem, datLuat, nhay, lenh, doi, 
   kiem('không ai phạm: khen cả nhóm', co(binh, 'Không ai phạm'))
 
   const daBoc = new Set(); let trung = 0; let truoc = await diem('#luat', 'luatcam.bien')
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 60; i++) {
     lenh('function luatcam:doi_luat'); const l = await diem('#luat', 'luatcam.bien')
     if (l === truoc) trung++
     daBoc.add(l); truoc = l
   }
-  kiem('25 lần bốc: đủ 3 luật, không trùng liền nhau', [...daBoc].sort().join() === '1,2,3' && trung === 0, `${[...daBoc].sort()}; trùng ${trung}`)
+  kiem('60 lần bốc: đủ 8 luật, không trùng liền nhau', [...daBoc].sort().join() === '1,2,3,4,5,6,7,8' && trung === 0, `${[...daBoc].sort()}; trùng ${trung}`)
 
   // Thoát ra vào lại vẫn giữ điểm. Người mới vào không cướp danh hiệu.
   await datLuat(1); lenh('scoreboard players set An luatcam.loi 3'); lenh('scoreboard players set Binh luatcam.loi 1'); await cho(200)

@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "an": {
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "rewards": {
+    "function": "luatcam:noi_bo/da_an_uong"
+  }
+}

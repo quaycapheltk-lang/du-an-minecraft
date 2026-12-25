@@ -11,11 +11,16 @@ Mỗi ngày trong Minecraft, cả nhóm chịu chung một điều cấm. Ai ph�
 | Cấm nhảy | Nhảy một cái |
 | Cấm chạy nước rút | Chạy nước rút hơn 1 mét trên mặt đất |
 | Cấm đánh quái | Người chơi tự tay gây sát thương cho quái, kể cả bằng cung |
+| Cấm ăn uống | Ăn hoặc uống xong một món |
+| Cấm cúi người | Giữ phím cúi từ nửa giây |
+| Cấm mở rương và thùng | Mở rương, rương bẫy hoặc thùng gỗ |
+| Cấm xuống nước | Chân chạm nước; ngồi thuyền thì được |
+| Cấm chết | Chết một lần |
 
 - Luật đổi khi sang ngày mới trong game, khoảng 20 phút, hoặc sớm hơn nếu cả nhóm đi ngủ. Không lặp lại luật vừa rồi.
 - Có 5 giây đọc luật trước khi bắt đầu tính. Giữa hai lần tính lỗi nghỉ 3 giây.
 - Phạm lỗi chỉ mất mặt, không mất đồ. Bảng lỗi hiện bên phải màn hình.
-- Trong 1 giây sau khi trúng đòn, cú nhảy không bị tính, vì game đếm nhầm lúc bị hất lên thành nhảy.
+- Game đếm nhầm lúc bị bật lên thành nhảy. Vì vậy cú nhảy không bị tính khi vừa trúng đòn, ở trên khối slime hay giường, hoặc vừa ném Cầu Gió.
 - Phải có mặt ít nhất nửa ngày mới được làm Công Dân Gương Mẫu.
 - Chế độ sáng tạo và khán giả không tham gia.
 
@@ -34,24 +39,27 @@ Cần bật cheat hoặc có quyền quản trị (OP).
 | `/function luatcam:bat` | Bật và bốc luật mới |
 | `/function luatcam:tat` | Tạm tắt, không tính lỗi |
 | `/function luatcam:doi_luat` | Tổng kết ngay và đổi luật |
+| `/function luatcam:chon_luat {so:4}` | Tổng kết ngay và chọn luật theo thứ tự trong bảng trên, từ 1 đến 8 |
 | `/function luatcam:go_bo` | Xóa bảng điểm trước khi gỡ datapack |
 
 ## Trạng thái
 
 - [x] Chốt một ý tưởng, xem [kế hoạch](KE_HOACH.md)
 - [x] Bản nền 0.1 với ba luật
+- [x] Đủ tám luật, sửa lỗi nảy trên khối slime bị tính là nhảy
+- [ ] Bản Tin Làng: đọc kỷ lục vặt cuối ngày (đang làm)
 - [x] Kiểm tự động trên máy chủ 1.21.11 với người chơi giả
 - [ ] Chơi thử với 3 đến 4 người thật
 - [ ] Chỉnh theo góp ý, ra bản 1.0
 
 **Chưa có người thật chơi thử**, nên chưa biết chắc nhịp chơi vui đến đâu.
 
-**Giới hạn đã biết:** bật lên không phải do trúng đòn, ví dụ nảy trên khối slime, vẫn có thể bị tính là nhảy.
+**Giới hạn đã biết:** bị bật lên theo cách khác, ví dụ piston đẩy hoặc bạn ném Cầu Gió trúng chân, có thể vẫn bị tính là nhảy.
 
 ## Góp ý và góp mã
 
 - Báo lỗi hoặc đề xuất luật mới: [mở issue](../../issues/new/choose), mỗi issue một ý. Bàn chung ở [#3](../../issues/3).
-- Góp mã: fork rồi gửi pull request. Mã nằm trong `datapack/data/luatcam`, luật xử lý ở `function/noi_bo/nguoi_choi.mcfunction`.
+- Góp mã: fork rồi gửi pull request. Mã nằm trong `datapack/data/luatcam`, luật xử lý ở `function/noi_bo/nguoi_choi.mcfunction`. Muốn sửa lời thoại thì sửa `cong-cu/loi-thoai.json` rồi chạy `python3 cong-cu/tao-loi-thoai.py`.
 - Hiện chỉ làm Luật Cấm Hôm Nay, **tạm chưa nhận ý tưởng trò chơi khác**. Các ý đã gửi được giữ trong [Y_TUONG.md](Y_TUONG.md).
 
 Chạy bộ kiểm tra, cần Java 21, Node.js 22 trở lên và `server.jar` 1.21.11 từ [trang của Mojang](https://www.minecraft.net/en-us/download/server):

@@ -1,3 +1,9 @@
 scoreboard players set @s luatcam.nhay 0
 scoreboard players set @s luatcam.chay 0
 scoreboard players set @s luatcam.danh 0
+scoreboard players set @s luatcam.an 0
+scoreboard players set @s luatcam.cui 0
+scoreboard players set @s luatcam.ruong 0
+scoreboard players set @s luatcam.bay 0
+scoreboard players set @s luatcam.thung 0
+scoreboard players set @s luatcam.chet 0

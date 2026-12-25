@@ -1,0 +1,10 @@
+{
+  "1": {"ten": "Cấm nhảy", "cong_bo": "Hôm nay cấm nhảy. Gặp bậc cao thì kê thang, đừng nhún.", "pham": ["vừa nhảy, cả làng đều thấy!", "vừa nhảy, chân không chịu nghe lời.", "lại nhảy, tưởng không ai nhìn."]},
+  "2": {"ten": "Cấm chạy nước rút", "cong_bo": "Hôm nay cấm chạy nước rút. Đi bộ cho khỏe.", "pham": ["vừa chạy nước rút, vội đi đâu thế?", "vừa chạy, quên mất mình đang đi dạo.", "vừa chạy nước rút, trưởng thôn đuổi không kịp."]},
+  "3": {"ten": "Cấm đánh quái", "cong_bo": "Hôm nay cấm đánh quái. Có gì từ từ nói chuyện.", "pham": ["vừa đánh quái, chưa kịp nghe nó giải thích.", "vừa đánh quái, bên kia đòi gặp luật sư.", "vừa đánh quái, bạo lực không giải quyết được gì."]},
+  "4": {"ten": "Cấm ăn uống", "cong_bo": "Hôm nay cấm ăn uống. Đói là cảm giác thôi.", "pham": ["vừa ăn vụng, còn dính mép kìa.", "vừa bỏ bụng một món, cả làng nghe tiếng nhai.", "vừa ăn uống, ý chí đã thua cái bụng."]},
+  "5": {"ten": "Cấm cúi người", "cong_bo": "Hôm nay cấm cúi người. Ngẩng cao đầu mà sống.", "pham": ["vừa cúi người, đánh rơi gì à?", "vừa khom lưng, lén lút thấy rõ.", "vừa cúi người, trưởng thôn thấy hết rồi."]},
+  "6": {"ten": "Cấm mở rương và thùng", "cong_bo": "Hôm nay cấm mở rương và thùng. Đồ ai nấy ôm.", "pham": ["vừa mở kho, tay nhanh hơn não.", "vừa lục rương thùng, nói là chỉ nhìn thôi.", "vừa mở đồ ra xem, cả làng nghe tiếng kẹt."]},
+  "7": {"ten": "Cấm xuống nước", "cong_bo": "Hôm nay cấm xuống nước. Đi thuyền thì được.", "pham": ["đang ướt, khỏi chối.", "vừa xuống nước, bảo là trượt chân.", "vừa xuống nước, cá đã làm chứng."]},
+  "8": {"ten": "Cấm chết", "cong_bo": "Hôm nay cấm chết. Ai chết phải chịu trách nhiệm.", "pham": ["vừa chết khi chưa xin phép.", "vừa chết, vi phạm nghiêm trọng nội quy.", "vừa chết, biên bản đã lập xong."]}
+}

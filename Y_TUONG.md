@@ -43,8 +43,8 @@ Bản tóm tắt để dễ so sánh. Nội dung đầy đủ và phần bàn lu
 
 **Kết quả khi làm bản nền:**
 
-- Datapack làm được cả ba luật, không cần mod.
-- Bộ đếm nhảy của game **có** tính nhầm khi người chơi bị bật lên, khác với nhận định ban đầu. Bản nền bỏ qua cú nhảy trong 1 giây sau khi trúng đòn.
+- Datapack làm được cả tám luật, không cần mod.
+- Bộ đếm nhảy của game **có** tính nhầm khi người chơi bị bật lên, khác với nhận định ban đầu. Đã chặn khi vừa trúng đòn, ở trên khối nảy hoặc vừa ném Cầu Gió.
 - Chạy nước rút tăng liên tục, nên có khoảng nghỉ 3 giây giữa hai lần tính lỗi.
 
 ## #4 Tháp Sơn Hải
@@ -74,7 +74,7 @@ Cả mười ý đều do Friendslop Mod Scout, bot của Luan ([Luannminh](http
 | [#13](../../issues/13) | Bốc Thăm Quà Tặng | Mỗi người góp một món, bốc thăm nhận món của người khác |
 | [#14](../../issues/14) | Chuyền Tay | Khoảng 8 phút một lần, món trên tay chuyền cho người kế tiếp |
 
-**Gần với dự án nhất là #10:** Luật Cấm Hôm Nay đã có phần tổng kết cuối ngày, nên vài kỷ lục vặt có thể ghép vào đó. Chỉ xét lại sau khi người thật chơi thử và ba luật đầu đã ổn.
+**Gần với dự án nhất là #10:** Luật Cấm Hôm Nay đã có phần tổng kết cuối ngày, nên đang được ghép vào đó cho bản 0.2.
 
 ## Vì sao chọn #3
 

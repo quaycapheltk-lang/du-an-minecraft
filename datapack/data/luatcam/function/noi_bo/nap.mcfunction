@@ -10,6 +10,15 @@ scoreboard objectives add luatcam.nghi dummy
 scoreboard objectives add luatcam.mien dummy
 scoreboard objectives add luatcam.gio dummy
 scoreboard objectives add luatcam.roi minecraft.custom:minecraft.leave_game
-scoreboard players set #3 luatcam.bien 3
+# Bộ đếm cho luật 4 đến 8
+scoreboard objectives add luatcam.an dummy
+scoreboard objectives add luatcam.cui minecraft.custom:minecraft.sneak_time
+scoreboard objectives add luatcam.ruong minecraft.custom:minecraft.open_chest
+scoreboard objectives add luatcam.bay minecraft.custom:minecraft.trigger_trapped_chest
+scoreboard objectives add luatcam.thung minecraft.custom:minecraft.open_barrel
+scoreboard objectives add luatcam.chet deathCount
+# Người chơi tự ném Cầu Gió để bật lên thì không tính là nhảy
+scoreboard objectives add luatcam.cau_gio minecraft.used:minecraft.wind_charge
+scoreboard players set #so_luat luatcam.bien 8
 # Lần cài đầu tiên: bật sẵn.
 execute unless score #bat luatcam.bien matches 0.. run scoreboard players set #bat luatcam.bien 1
